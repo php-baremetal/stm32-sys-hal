@@ -1,0 +1,22 @@
+{
+    "name": "php-baremetal/stm32-sys-hal",
+    "description": "STM32 (Zephyr) sys HAL for ext-sys: timing, restart, timed deep sleep, reset reason, chip info, memory.",
+    "type": "bm-hal",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Gianfrancesco Aurecchia",
+            "email": "gianfri@php-baremetal.com"
+        }
+    ],
+    "require": {},
+    "provide": {
+        "php-baremetal/sys-hal": "1.0.0"
+    },
+    "extra": {
+        "baremetal": {
+            "platform": "stm32",
+            "zephyr-kconfig": "zephyr.conf"
+        }
+    }
+}
